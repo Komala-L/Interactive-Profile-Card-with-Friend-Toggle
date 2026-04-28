@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy';
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(34, 98, 217);
+}
+
+#card {
+    height: 25rem;
+    width: 20rem;
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+}
+
+#card-img {
+    height: 60%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0.8rem;
+}
+
+#card h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-left: 5rem;
+}
+
+#card h5 {
+    font-size: 1.3rem;
+    color: red;
+    margin-top: 0.5rem;
+    margin-left: 5.3rem;
+}
+
+#card button {
+    background-color: cadetblue;
+    color: #fff;
+    font-weight: 700;
+    padding: 0.8rem 1.9rem;
+    border-radius: 0.4rem;
+    border: none;
+    margin: 0.5rem;
+    margin-left: 4rem; 
+}
